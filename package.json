@@ -1,0 +1,19 @@
+{
+  "name": "space-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ULTIMATE SPACE EXPLORER — 3D Space Exploration and Flight Simulator built with Three.js, GSAP, and Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

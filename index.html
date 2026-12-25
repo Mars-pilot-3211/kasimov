@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="SPACE EXPLORER — Professional 3D Space Exploration and Flight Simulator built with Three.js" />
+  <title>SPACE EXPLORER — 3D Space Simulator</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+</head>
+<body>
+  <!-- Main WebGL Canvas Container -->
+  <div id="game-container"></div>
+
+  <!-- WebGL Fallback Warning (hidden unless WebGL fails) -->
+  <div id="webgl-fallback" class="hidden">
+    <div class="fallback-card">
+      <h1>WEBGL UNAVAILABLE</h1>
+      <p>SPACE EXPLORER requires WebGL hardware acceleration to render the 3D universe. Please enable hardware acceleration in your browser or update your graphics drivers.</p>
+    </div>
+  </div>
+
+  <!-- UI Root Overlay -->
+  <div id="ui-root">
+    <!-- Cinematic Main Menu -->
+    <div id="main-menu" class="ui-screen active"></div>
+
+    <!-- In-Game HUD -->
+    <div id="hud" class="ui-screen hidden"></div>
+
+    <!-- Interactive Galaxy Map -->
+    <div id="galaxy-map-modal" class="ui-screen hidden"></div>
+
+    <!-- Mission Interface -->
+    <div id="mission-modal" class="ui-screen hidden"></div>
+
+    <!-- Space Station Terminal -->
+    <div id="station-modal" class="ui-screen hidden"></div>
+
+    <!-- Settings Menu -->
+    <div id="settings-modal" class="ui-screen hidden"></div>
+
+    <!-- Pause Menu -->
+    <div id="pause-modal" class="ui-screen hidden"></div>
+
+    <!-- Credits Modal -->
+    <div id="credits-modal" class="ui-screen hidden"></div>
+
+    <!-- Global Notifications / Discovery Banners -->
+    <div id="notification-layer"></div>
+
+    <!-- Cinematic Transition Veil -->
+    <div id="transition-veil"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
